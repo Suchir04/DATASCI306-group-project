@@ -1,0 +1,5 @@
+area_fips,own_code,industry_code,industry_label,agglvl_code,year,qtr,annual_avg_estabs,annual_avg_emplvl,total_annual_wages,annual_avg_wkly_wage,avg_annual_pay
+US000,5,44-45,Retail_Trade,14,2024,A,1070111,15479194,651293900629,809,42075
+US000,5,51,Information_Tech_Media,14,2024,A,294664,2904986,506769522547,3355,174448
+US000,5,62,Healthcare_Social_Assistance,14,2024,A,2024561,22217638,1435886541728,1243,64628
+US000,5,31-33,Manufacturing,14,2024,A,397198,12733350,1088206736853,1643,85461
